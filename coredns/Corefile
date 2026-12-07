@@ -12,7 +12,6 @@
         192.168.18.2 home.hisbaan.com 
         192.168.18.2 homeproxy.hisbaan.com 
         192.168.18.2 jellyfin.hisbaan.com 
-        192.168.18.2 loupe.hisbaan.com 
         192.168.18.2 miniflux.hisbaan.com 
         192.168.18.2 nextcloud.hisbaan.com 
         192.168.18.2 prowlarr.hisbaan.com 
@@ -24,6 +23,7 @@
         192.168.18.2 wg.hisbaan.com 
         
         192.168.18.251 herdr.lab.hisbaan.com
+        192.168.18.251 loupe.hisbaan.com 
         192.168.18.251 herdr.affiniti.hisbaan.com
         192.168.18.251 ovis.lab.hisbaan.com
         192.168.18.251 ovis.affiniti.hisbaan.com

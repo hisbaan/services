@@ -34,3 +34,8 @@ ovis.affiniti.hisbaan.com {
 	import cloudflare_dns
 	reverse_proxy 192.168.18.8:7317
 }
+
+loupe.hisbaan.com {
+	import hsts
+	import proxy loupe:3000
+}
