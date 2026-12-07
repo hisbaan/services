@@ -2,6 +2,12 @@
 	email hisbaan@gmail.com
 }
 
+(proxy) {
+	reverse_proxy {args[0]} {
+		header_up X-Real-IP {remote_host}
+	}
+}
+
 (cloudflare_dns) {
 	tls {
 		dns cloudflare {env.CLOUDFLARE_API_TOKEN}
@@ -12,30 +18,31 @@
 
 herdr.lab.hisbaan.com {
 	import cloudflare_dns
-	reverse_proxy 192.168.18.2:7317
+	import proxy 192.168.18.2:7317
 }
 
 ovis.lab.hisbaan.com {
 	import cloudflare_dns
-	reverse_proxy 192.168.18.2:7317
+	import proxy 192.168.18.2:7317
 }
 
 t3code.lab.hisbaan.com {
 	import cloudflare_dns
-	reverse_proxy 192.168.18.2:3773
+	import proxy 192.168.18.2:3773
 }
 
 herdr.affiniti.hisbaan.com {
 	import cloudflare_dns
-	reverse_proxy 192.168.18.8:7317
+	import proxy 192.168.18.8:7317
 }
 
 ovis.affiniti.hisbaan.com {
 	import cloudflare_dns
-	reverse_proxy 192.168.18.8:7317
+	import proxy 192.168.18.8:7317
+}
 }
 
 loupe.hisbaan.com {
-	import hsts
+	import cloudflare_dns
 	import proxy loupe:3000
 }
