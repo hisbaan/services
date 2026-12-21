@@ -5,8 +5,6 @@ services:
       - DISABLE_IPV6=true
     image: ghcr.io/wg-easy/wg-easy:15
     container_name: wg-easy
-    networks:
-      - labnet
     volumes:
       - /mnt/nas/docker/wg-easy/wireguard:/etc/wireguard
       - /run/current-system/kernel-modules/lib/modules:/lib/modules:ro
@@ -22,6 +20,10 @@ services:
       # - net.ipv6.conf.all.disable_ipv6=0
       # - net.ipv6.conf.all.forwarding=1
       # - net.ipv6.conf.default.forwarding=1
+    networks:
+      labnet:
+        ipv4_address: 172.20.0.2
+
 networks:
   labnet:
     external: true
