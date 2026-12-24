@@ -12,7 +12,8 @@ services:
       - /mnt/nas/docker/caddy-public/data:/data
       - /mnt/nas/docker/caddy-public/config:/config
     networks:
-      - labnet
+      labnet:
+        ipv4_address: 172.20.0.3
 
 networks:
   labnet:
