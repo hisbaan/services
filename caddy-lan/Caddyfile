@@ -40,7 +40,6 @@ ovis.affiniti.hisbaan.com {
 	import cloudflare_dns
 	import proxy 192.168.18.8:7317
 }
-}
 
 loupe.hisbaan.com {
 	import cloudflare_dns
