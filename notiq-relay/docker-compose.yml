@@ -1,0 +1,12 @@
+services:
+  notiq-relay:
+    image: ghcr.io/hisbaan/notiq:canary
+    container_name: notiq-relay
+    restart: unless-stopped
+    env_file: .env
+    mem_limit: 256m
+    networks:
+      - labnet
+networks:
+  labnet:
+    external: true
