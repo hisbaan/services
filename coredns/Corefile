@@ -3,27 +3,26 @@
         192.168.18.2 ip.hisbaan.com
         192.168.18.2 ddns.hisbaan.com
 
-        192.168.18.2 api.auth.hisbaan.com 
-        192.168.18.2 api.whereis.hisbaan.com
-        192.168.18.2 bazarr.hisbaan.com 
-        192.168.18.2 bluebubbles.hisbaan.com 
-        192.168.18.2 bookorbit.hisbaan.com 
-        192.168.18.2 git.hisbaan.com 
-        192.168.18.2 home.hisbaan.com 
-        192.168.18.2 homeproxy.hisbaan.com 
-        192.168.18.2 jellyfin.hisbaan.com 
-        192.168.18.2 miniflux.hisbaan.com 
-        192.168.18.2 nextcloud.hisbaan.com 
-        192.168.18.2 prowlarr.hisbaan.com 
-        192.168.18.2 radarr.hisbaan.com 
-        192.168.18.2 relay.notiq.hisbaan.com
-        192.168.18.2 sabnzbd.hisbaan.com 
-        192.168.18.2 seerr.hisbaan.com 
-        192.168.18.2 sonarr.hisbaan.com 
-        192.168.18.2 wallabag.hisbaan.com 
-        192.168.18.2 wg.hisbaan.com 
-        
-        192.168.18.251 herdr.lab.hisbaan.com
+        192.168.18.252 api.auth.hisbaan.com
+        192.168.18.252 api.whereis.hisbaan.com
+        192.168.18.252 bazarr.hisbaan.com
+        192.168.18.252 bluebubbles.hisbaan.com
+        192.168.18.252 bookorbit.hisbaan.com
+        192.168.18.252 git.hisbaan.com
+        192.168.18.252 home.hisbaan.com
+        192.168.18.252 homeproxy.hisbaan.com
+        192.168.18.252 jellyfin.hisbaan.com
+        192.168.18.252 miniflux.hisbaan.com
+        192.168.18.252 nextcloud.hisbaan.com
+        192.168.18.252 prowlarr.hisbaan.com
+        192.168.18.252 radarr.hisbaan.com
+        192.168.18.252 relay.notiq.hisbaan.com
+        192.168.18.252 sabnzbd.hisbaan.com
+        192.168.18.252 seerr.hisbaan.com
+        192.168.18.252 sonarr.hisbaan.com
+        192.168.18.252 wallabag.hisbaan.com
+        192.168.18.252 wg.hisbaan.com
+
         192.168.18.251 loupe.hisbaan.com 
         192.168.18.251 herdr.affiniti.hisbaan.com
         192.168.18.251 ovis.lab.hisbaan.com

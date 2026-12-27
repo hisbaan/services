@@ -7,6 +7,10 @@ services:
       - '192.168.18.2:80:80'
       - '192.168.18.2:443:443'
       - '192.168.18.2:443:443/udp'
+      # internal access ip, to prevent issues with router NAT
+      - '192.168.18.252:80:80'
+      - '192.168.18.252:443:443'
+      - '192.168.18.252:443:443/udp'
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
       - /mnt/nas/docker/caddy-public/data:/data
