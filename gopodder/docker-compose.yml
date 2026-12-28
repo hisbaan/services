@@ -1,0 +1,17 @@
+services:
+  gopodder:
+    image: ghcr.io/cbrgm/gopodder:v1.5.1
+    container_name: gopodder
+    restart: unless-stopped
+    user: "1000:1000"
+    command: ["serve", "--db-path", "/data/gopodder.db"]
+    environment:
+      GOPODDER_SETTING_SELF_REGISTRATION: "false"
+    volumes:
+      - /mnt/nas/docker/gopodder:/data
+    networks:
+      - labnet
+
+networks:
+  labnet:
+    external: true
