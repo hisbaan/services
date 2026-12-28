@@ -45,3 +45,23 @@ loupe.hisbaan.com {
 	import cloudflare_dns
 	import proxy loupe:3000
 }
+
+sonarr.hisbaan.com {
+	import cloudflare_dns
+	import proxy sonarr:8989
+}
+
+radarr.hisbaan.com {
+	import cloudflare_dns
+	import proxy radarr:7878
+}
+
+prowlarr.hisbaan.com {
+	import cloudflare_dns
+	import proxy prowlarr:9696
+}
+
+sabnzbd.hisbaan.com {
+	import cloudflare_dns
+	import proxy sabnzbd:8080
+}

@@ -1,7 +1,6 @@
 services:
   radarr:
     image: lscr.io/linuxserver/radarr:latest
-    # image: ghcr.io/hotio/radarr:latest
     container_name: radarr
     restart: unless-stopped
     environment:
@@ -14,13 +13,10 @@ services:
     # ports:
     #   - 7878:7878
     networks:
-      # labnet:
-      #   ipv4_address: 172.20.0.5
       - labnet
 
   sonarr:
     image: lscr.io/linuxserver/sonarr:latest
-    # image: ghcr.io/hotio/sonarr:latest
     container_name: sonarr
     restart: unless-stopped
     environment:
@@ -33,27 +29,6 @@ services:
     # ports:
     #   - 8989:8989
     networks:
-      # labnet:
-      #   ipv4_address: 172.20.0.6
-      - labnet
-
-  bazarr:
-    image: lscr.io/linuxserver/bazarr:latest
-    # image: ghcr.io/hotio/bazarr:latest
-    container_name: bazarr
-    restart: unless-stopped
-    environment:
-      - PUID=1000
-      - PGID=1000
-      - TZ=Etc/UTC
-    volumes:
-      - /mnt/nas/docker/bazarr/config:/config
-      - /mnt/nas/media/media:/data/media
-    ports:
-      - 6767:6767
-    networks:
-      # labnet:
-      #   ipv4_address: 172.20.0.7
       - labnet
 
   sabnzbd:
@@ -71,8 +46,6 @@ services:
     #   - 8081:8080
     restart: unless-stopped
     networks:
-      # labnet:
-      #   ipv4_address: 172.20.0.8
       - labnet
 
   prowlarr:
@@ -89,8 +62,6 @@ services:
     volumes:
       - /mnt/nas/docker/prowlarr/config:/config
     networks:
-      # labnet:
-      #   ipv4_address: 172.20.0.9
       - labnet
 
   seerr:
@@ -100,7 +71,6 @@ services:
     environment:
       - LOG_LEVEL=debug
       - TZ=America/Toronto
-      # - PORT=5055 #optional
     # ports:
     #   - 5055:5055
     volumes:
@@ -113,8 +83,6 @@ services:
       retries: 3
     restart: unless-stopped
     networks:
-      # labnet:
-      #   ipv4_address: 172.20.0.10
       - labnet
 
   autoscan:
@@ -131,8 +99,6 @@ services:
       - TZ=Etc/UTC
     restart: unless-stopped
     networks:
-      # labnet:
-      #   ipv4_address: 172.20.0.12
       - labnet
 
 networks:

@@ -34,31 +34,6 @@ seerr.hisbaan.com {
 	import proxy seerr:5055
 }
 
-sonarr.hisbaan.com {
-	import hsts
-	import proxy sonarr:8989
-}
-
-radarr.hisbaan.com {
-	import hsts
-	import proxy radarr:7878
-}
-
-bazarr.hisbaan.com {
-	import hsts
-	import proxy bazarr:6767
-}
-
-prowlarr.hisbaan.com {
-	import hsts
-	import proxy prowlarr:9696
-}
-
-sabnzbd.hisbaan.com {
-	import hsts
-	import proxy sabnzbd:8080
-}
-
 # home
 
 home.hisbaan.com {
@@ -78,6 +53,16 @@ api.whereis.hisbaan.com {
 }
 
 # files and reading
+
+seafile.hisbaan.com {
+	import hsts
+	import proxy seafile:80
+}
+
+opencloud.hisbaan.com {
+	import hsts
+	import proxy opencloud:9200
+}
 
 nextcloud.hisbaan.com {
 	# nextcloud aio's apache runs with host networking
@@ -102,6 +87,11 @@ bookorbit.hisbaan.com {
 git.hisbaan.com {
 	import hsts
 	import proxy forgejo:3000
+}
+
+vw.hisbaan.com {
+	import hsts
+	import proxy vaultwarden:80
 }
 
 wg.hisbaan.com {

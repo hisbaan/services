@@ -5,7 +5,6 @@
 
         192.168.18.252 api.auth.hisbaan.com
         192.168.18.252 api.whereis.hisbaan.com
-        192.168.18.252 bazarr.hisbaan.com
         192.168.18.252 bluebubbles.hisbaan.com
         192.168.18.252 bookorbit.hisbaan.com
         192.168.18.252 git.hisbaan.com
@@ -14,15 +13,15 @@
         192.168.18.252 jellyfin.hisbaan.com
         192.168.18.252 miniflux.hisbaan.com
         192.168.18.252 nextcloud.hisbaan.com
-        192.168.18.252 prowlarr.hisbaan.com
-        192.168.18.252 radarr.hisbaan.com
         192.168.18.252 relay.notiq.hisbaan.com
-        192.168.18.252 sabnzbd.hisbaan.com
         192.168.18.252 seerr.hisbaan.com
-        192.168.18.252 sonarr.hisbaan.com
         192.168.18.252 wallabag.hisbaan.com
         192.168.18.252 wg.hisbaan.com
 
+        192.168.18.251 prowlarr.hisbaan.com
+        192.168.18.251 radarr.hisbaan.com
+        192.168.18.251 sabnzbd.hisbaan.com
+        192.168.18.251 sonarr.hisbaan.com
         192.168.18.251 loupe.hisbaan.com 
         192.168.18.251 ovis.affiniti.hisbaan.com
         192.168.18.251 ovis.lab.hisbaan.com
