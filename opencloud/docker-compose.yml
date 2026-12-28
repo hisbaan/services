@@ -1,0 +1,31 @@
+services:
+  opencloud:
+    image: opencloudeu/opencloud:9.1.2
+    container_name: opencloud
+    restart: unless-stopped
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        if [ ! -f /etc/opencloud/opencloud.yaml ]; then
+          opencloud init
+        fi
+        exec opencloud server
+    environment:
+      OC_URL: https://opencloud.hisbaan.com
+      OC_INSECURE: "false"
+      PROXY_TLS: "false"
+      PROXY_HTTP_ADDR: 0.0.0.0:9200
+      IDM_CREATE_DEMO_USERS: "false"
+      STORAGE_USERS_DRIVER: posix
+      WEB_OPTION_DISABLE_SPONSOR_LINK: true
+    extra_hosts:
+      - "opencloud.hisbaan.com:172.20.0.3"
+    volumes:
+      - /mnt/nas/docker/opencloud/config:/etc/opencloud
+      - /mnt/nas/docker/opencloud/data:/var/lib/opencloud
+    networks:
+      - labnet
+
+networks:
+  labnet:
+    external: true
