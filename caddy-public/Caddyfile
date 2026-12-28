@@ -59,11 +59,6 @@ api.whereis.hisbaan.com {
 
 # files and reading
 
-seafile.hisbaan.com {
-	import hsts
-	import proxy seafile:80
-}
-
 opencloud.hisbaan.com {
 	import hsts
 	import proxy opencloud:9200
